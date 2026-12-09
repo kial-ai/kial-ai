@@ -16,4 +16,4 @@ and AI automation for small businesses.
 - Data pipelines for US and Japanese market data
 - Automation for small businesses
 
-Built by KialAI, Kaitar USA LLC · [kaitarusa.com](https://kaitarusa.com)
+© 2026 Kaitar USA LLC · KialAI is a brand of Kaitar USA LLC · [kaitarusa.com](https://kaitarusa.com)
